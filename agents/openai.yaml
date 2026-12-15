@@ -1,0 +1,4 @@
+interface:
+  display_name: "Theory Video Editor"
+  short_description: "Write and edit mysteries, fan theories and reveals"
+  default_prompt: "Use $theory-video-editor to turn my evidence into a suspenseful theory video with timed reveals and music cues."
