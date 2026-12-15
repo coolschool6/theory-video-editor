@@ -11,6 +11,7 @@ Clone the repository into your Codex skills directory. The default location is `
 ## Explore the references
 
 - [Skill instructions](SKILL.md)
+- [20 suspense edits, 20 sound effects and a timed mystery scene](references/suspense.md)
 - [Reveal examples and timing](references/reveals.md)
 - [Camera moves, audio and review](references/craft.md)
 - [Reference scenes with timestamps](references/scenes.md)
@@ -21,6 +22,9 @@ Clone the repository into your Codex skills directory. The default location is `
 Run the cue finder with Python 3 from the repository root. It uses the standard library.
 
 ```sh
+python scripts/cues.py --list-edits
+python scripts/cues.py --edit suspicious-word
+python scripts/cues.py --edit false-ending
 python scripts/cues.py --moment discovery
 python scripts/cues.py --moment quote
 python scripts/cues.py --repeat
